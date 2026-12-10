@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="footsy_blue">#1565E6</color>
+    <color name="footsy_dark">#1A1A1A</color>
+    <color name="footsy_gray">#F5F5F5</color>
+    <color name="footsy_text">#666666</color>
+
+</resources>

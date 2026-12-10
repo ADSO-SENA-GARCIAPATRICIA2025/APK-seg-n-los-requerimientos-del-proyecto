@@ -1,0 +1,19 @@
+<resources>
+    <item type="id" name="email" />
+    <item type="id" name="password" />
+    <item type="id" name="name" />
+    <item type="id" name="confirmation" />
+    <item type="id" name="terms" />
+    <item type="id" name="feedback" />
+    <item type="id" name="login" />
+    <item type="id" name="register" />
+    <item type="id" name="open_register" />
+    <item type="id" name="back_login" />
+    <item type="id" name="search" />
+    <item type="id" name="products" />
+    <item type="id" name="open_profile" />
+    <item type="id" name="phone" />
+    <item type="id" name="save_profile" />
+    <item type="id" name="back_catalog" />
+    <item type="id" name="logout" />
+</resources>
